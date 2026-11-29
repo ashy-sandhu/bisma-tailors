@@ -1,0 +1,72 @@
+name: bisma_tailors
+description: "Bisma Tailors Mobile App - Tailoring Shop Operations, Measurements, and Delivery Management"
+publish_to: 'none'
+
+version: 1.0.4+2006
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI, Brand & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # State Management
+  provider: ^6.1.2
+
+  # Offline-First Database & Storage
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # Fabric Photo Capture
+  image_picker: ^1.1.2
+
+  # Date, Time & Utilities
+  intl: ^0.19.0
+  uuid: ^4.4.0
+
+  # Daily Offline Notifications & Scheduling
+  flutter_local_notifications: ^17.2.1+2
+  timezone: ^0.9.4
+
+  # Customer WhatsApp & Actions
+  url_launcher: ^6.3.0
+
+  # Network & Cloud Sync
+  connectivity_plus: ^6.0.5
+  http: ^1.2.2
+  http_parser: ^4.0.2
+  flutter_secure_storage: ^9.2.2
+
+  # Thermal Printing Utilities
+  esc_pos_utils_plus: ^2.0.4
+  pdf: ^3.12.0
+  share_plus: ^12.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+dependency_overrides:
+  path_provider_foundation: 2.4.0
+  archive: ^4.0.10
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0A3D2F"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"

@@ -1,0 +1,38 @@
+========================================================================
+BISMA TAILORS - WIRELESS ESC/POS THERMAL PRINTER BRIDGE SETUP GUIDE
+========================================================================
+
+PURPOSE:
+Enables the Bisma Tailors Android mobile app / tablet to print receipts, 
+customer slips, and cloth tags directly over Wi-Fi to a USB Thermal Printer 
+connected to a Windows PC (e.g. BISMACLOTH-PC at 192.168.100.34).
+
+------------------------------------------------------------------------
+STEP 1: ON THE PC WITH THE USB THERMAL PRINTER (e.g. BISMACLOTH-PC):
+------------------------------------------------------------------------
+1. Copy the entire 'thermal_bridge' folder to that PC (e.g. to Desktop or C:\BismaBridge).
+2. Right-click 'Start-BismaThermalBridge.bat' and select "Run as administrator".
+3. The bridge will automatically:
+   - Allow Port 9100 in Windows Firewall.
+   - Detect your thermal printer (e.g. POSPrinter POS-80C / XP-80 / Rongta).
+   - Start listening on Port 9100.
+   - Keep this command window open while the shop is open!
+
+------------------------------------------------------------------------
+STEP 2: IN THE BISMA TAILORS APP (ON MOBILE / TABLET):
+------------------------------------------------------------------------
+1. Open the Bisma Tailors App.
+2. Tap the 'Settings' tab (bottom navigation).
+3. Under "Thermal Receipt Printer":
+   - Printer IP: 192.168.100.34
+   - Printer Port: 9100
+4. Tap "Test Thermal Print Connection".
+5. Your USB thermal printer on BISMACLOTH-PC will immediately print a test slip!
+
+------------------------------------------------------------------------
+NOTE:
+- No third-party drivers or paid software required.
+- Uses Windows built-in RAW spooler API.
+- If you change the PC IP, update the IP in the App Settings.
+========================================================================
+

@@ -1,0 +1,111 @@
+# ==============================================================================
+# Flutter / Dart
+# ==============================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+doc/api/
+
+# Flutter Symbols & Maps
+app.*.symbols
+app.*.map.json
+
+# ==============================================================================
+# Android
+# ==============================================================================
+**/android/.gradle/
+**/android/captures/
+**/android/gradleBuild/
+**/android/**/build/
+android/local.properties
+android/GeneratedPluginRegistrant.java
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Android keystores & secrets
+*.jks
+*.keystore
+key.properties
+
+# ==============================================================================
+# iOS / macOS
+# ==============================================================================
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Frameworks/App.xcframework
+**/ios/Frameworks/Flutter.xcframework
+**/Pods/
+**/Podfile.lock
+.symlinks/
+
+# ==============================================================================
+# Windows / Linux Desktop
+# ==============================================================================
+windows/flutter/ephemeral/
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugin_registrant.cc
+
+linux/flutter/ephemeral/
+linux/flutter/generated_plugins.cmake
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugin_registrant.cc
+
+# Compiled Binaries & Test Artifacts
+*.exe
+*.bin
+*.dll
+*.obj
+*.o
+*.pdb
+
+# ==============================================================================
+# Backend (Laravel / PHP / Node)
+# ==============================================================================
+backend/vendor/
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/database/*.sqlite*
+backend/public/storage
+backend/public/hot
+backend/public/build
+backend/.phpunit.result.cache
+backend/storage/*.key
+backend/storage/logs/*.log
+
+# ==============================================================================
+# IDEs, Editors & OS Files
+# ==============================================================================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
+*.log
+
+# ==============================================================================
+# FVM (Flutter Version Management)
+# ==============================================================================
+.fvm/
